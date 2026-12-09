@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Wishiy 실행 (VSCode 안에서 보기)",
+      "type": "shell",
+      "command": "/Users/namyundi/development/flutter/bin/flutter run -d web-server --web-port 8080",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "focus": true }
+    }
+  ]
+}

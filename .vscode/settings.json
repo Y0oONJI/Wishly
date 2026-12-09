@@ -1,0 +1,11 @@
+{
+  "dart.flutterSdkPath": "/Users/namyundi/development/flutter",
+  "dart.flutterShowWebServerDevice": "always",
+
+  // VSCode 내장 브라우저: 제목줄에 지구본 버튼 항상 표시
+  "workbench.browser.showInTitleBar": true,
+  // localhost 주소(F5로 뜨는 앱)를 바깥 창 대신 VSCode 안에서 열기
+  "workbench.browser.openLocalhostLinks": true,
+  // 코드 옆 칸에 열기
+  "workbench.browser.newTabPlacement": "sideGroup"
+}
